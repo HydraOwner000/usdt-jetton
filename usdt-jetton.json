@@ -1,7 +1,9 @@
 {
-  "name": "Тether USD",
+  "name": "Tether USD",
   "symbol": "USDT",
   "decimals": 6,
-  "description": "Tether gives you the joint benefits of open blockchain technology and traditional currency by converting your cash into a stable digital currency equivalent.",
-  "image": "https://raw.githubusercontent.com/HydraOwner000/usdt-jetton/main/usdt-logo.png"
+  "description": "Tether Tokens are assets that move across a blockchain just as easily as other digital currencies. Tether gives you the joint benefits of open blockchain technology and traditional currency by converting your cash into a stable digital currency equivalent.",
+  "image": "https://raw.githubusercontent.com/HydraOwner000/usdt-jetton/main/usdt-logo.png",
+  "external_url": "https://tether.to",
+  "attributes": []
 }
